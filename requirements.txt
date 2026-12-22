@@ -1,0 +1,5 @@
+catboost==1.2.10
+evidently==0.7.21
+pandas==2.3.3
+prometheus-client==0.24.1
+scikit-learn==1.10.0

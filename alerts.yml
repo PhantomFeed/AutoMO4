@@ -1,0 +1,21 @@
+groups:
+  - name: credit-g
+    rules:
+      - alert: ModelF1Low
+        expr: ml_model_f1{job="credit-g"} < 0.65
+        for: 6s
+        labels: {severity: warning}
+        annotations:
+          summary: 'Credit-g F1 (good) = {{ printf "%.3f" $value }} < 0.65'
+      - alert: ParityGapHigh
+        expr: ml_demographic_parity_gap{job="credit-g"} >= 0.25
+        for: 6s
+        labels: {severity: warning}
+        annotations:
+          summary: 'Selection rate gap = {{ printf "%.3f" $value }} >= 0.25'
+      - alert: DataDrift
+        expr: ml_drift_p_value{job="credit-g"} < 0.05
+        for: 6s
+        labels: {severity: warning}
+        annotations:
+          summary: 'Drift in {{ $labels.column }} (p = {{ printf "%.3g" $value }})'

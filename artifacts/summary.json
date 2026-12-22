@@ -1,0 +1,87 @@
+{
+  "normal": {
+    "rows": 250,
+    "mean_age": 36.452,
+    "positive_target_share": 0.7,
+    "age_ks_p": 0.6862937345507706,
+    "target_chi_square_p": 1.0,
+    "selection_rate": {
+      "female": 0.6623376623376623,
+      "male": 0.6763005780346821
+    },
+    "group_sizes": {
+      "male": 173,
+      "female": 77
+    },
+    "demographic_parity_gap": 0.013962915697019795,
+    "f1": 0.8046647230320699
+  },
+  "age_shift": {
+    "rows": 250,
+    "mean_age": 41.452,
+    "positive_target_share": 0.7,
+    "age_ks_p": 2.2156627734905054e-07,
+    "target_chi_square_p": 1.0,
+    "selection_rate": {
+      "female": 0.6883116883116883,
+      "male": 0.6994219653179191
+    },
+    "group_sizes": {
+      "male": 173,
+      "female": 77
+    },
+    "demographic_parity_gap": 0.011110277006230795,
+    "f1": 0.8080229226361032
+  },
+  "class_shift": {
+    "rows": 110,
+    "mean_age": 35.163636363636364,
+    "positive_target_share": 0.3181818181818182,
+    "age_ks_p": 0.9305948589579656,
+    "target_chi_square_p": 2.3595641723849665e-18,
+    "selection_rate": {
+      "female": 0.45,
+      "male": 0.5714285714285714
+    },
+    "group_sizes": {
+      "male": 70,
+      "female": 40
+    },
+    "demographic_parity_gap": 0.12142857142857139,
+    "f1": 0.6021505376344086
+  },
+  "combined": {
+    "rows": 110,
+    "mean_age": 40.163636363636364,
+    "positive_target_share": 0.3181818181818182,
+    "age_ks_p": 0.00024104886501591195,
+    "target_chi_square_p": 2.3595641723849665e-18,
+    "selection_rate": {
+      "female": 0.5,
+      "male": 0.6
+    },
+    "group_sizes": {
+      "male": 70,
+      "female": 40
+    },
+    "demographic_parity_gap": 0.09999999999999998,
+    "f1": 0.5979381443298969
+  },
+  "incident": {
+    "rows": 110,
+    "mean_age": 40.163636363636364,
+    "positive_target_share": 0.3181818181818182,
+    "age_ks_p": 0.00024104886501591195,
+    "target_chi_square_p": 2.3595641723849665e-18,
+    "selection_rate": {
+      "female": 0.0,
+      "male": 0.6
+    },
+    "group_sizes": {
+      "male": 70,
+      "female": 40
+    },
+    "demographic_parity_gap": 0.6,
+    "f1": 0.5194805194805194
+  }
+}

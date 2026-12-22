@@ -1,0 +1,106 @@
+[
+  {
+    "scenario": "normal",
+    "f1": {
+      "metric": {
+        "__name__": "ml_model_f1",
+        "instance": "127.0.0.1:8001",
+        "job": "credit-g"
+      },
+      "value": [
+        1797960570.036,
+        "0.8046647230320699"
+      ]
+    },
+    "alerts": []
+  },
+  {
+    "scenario": "incident",
+    "f1": {
+      "metric": {
+        "__name__": "ml_model_f1",
+        "instance": "127.0.0.1:8001",
+        "job": "credit-g"
+      },
+      "value": [
+        1797960579.191,
+        "0.5194805194805194"
+      ]
+    },
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "ModelF1Low",
+          "instance": "127.0.0.1:8001",
+          "job": "credit-g",
+          "severity": "warning"
+        },
+        "annotations": {
+          "summary": "Credit-g F1 (good) = 0.519 < 0.65"
+        },
+        "state": "firing",
+        "activeAt": "2026-12-22T17:29:33.17141102Z",
+        "value": "5.194805194805194e-01"
+      },
+      {
+        "labels": {
+          "alertname": "ParityGapHigh",
+          "instance": "127.0.0.1:8001",
+          "job": "credit-g",
+          "severity": "warning"
+        },
+        "annotations": {
+          "summary": "Selection rate gap = 0.600 >= 0.25"
+        },
+        "state": "firing",
+        "activeAt": "2026-12-22T17:29:33.17141102Z",
+        "value": "6e-01"
+      },
+      {
+        "labels": {
+          "alertname": "DataDrift",
+          "column": "age",
+          "instance": "127.0.0.1:8001",
+          "job": "credit-g",
+          "severity": "warning"
+        },
+        "annotations": {
+          "summary": "Drift in age (p = 0.000241)"
+        },
+        "state": "firing",
+        "activeAt": "2026-12-22T17:29:33.17141102Z",
+        "value": "2.4104886501591195e-04"
+      },
+      {
+        "labels": {
+          "alertname": "DataDrift",
+          "column": "class",
+          "instance": "127.0.0.1:8001",
+          "job": "credit-g",
+          "severity": "warning"
+        },
+        "annotations": {
+          "summary": "Drift in class (p = 2.36e-18)"
+        },
+        "state": "firing",
+        "activeAt": "2026-12-22T17:29:33.17141102Z",
+        "value": "2.3595641723849665e-18"
+      }
+    ]
+  },
+  {
+    "scenario": "normal",
+    "f1": {
+      "metric": {
+        "__name__": "ml_model_f1",
+        "instance": "127.0.0.1:8001",
+        "job": "credit-g"
+      },
+      "value": [
+        1797960581.243,
+        "0.8046647230320699"
+      ]
+    },
+    "alerts": []
+  }
+]
